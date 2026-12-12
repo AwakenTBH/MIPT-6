@@ -37,8 +37,6 @@ An Android application built with Kotlin and Jetpack Compose that displays hydro
 
 ## Screenshots
 
-> **Note:** Capture screenshots from an Android device or emulator and save them under `docs/screenshots/` using the filenames below so they render automatically here.
-
 | Login Screen | Register Screen |
 | :---: | :---: |
 | ![Login screen](docs/screenshots/auth-login.png) | ![Register screen](docs/screenshots/auth-register.png) |
@@ -73,7 +71,7 @@ An Android application built with Kotlin and Jetpack Compose that displays hydro
 
 ### 1. Clone & Open the Project
 
-1. Clone the repository and open the `MapApp` directory in Android Studio.
+1. Clone the repository and open the cloned project folder in Android Studio.
 2. Let Gradle sync the project dependencies.
 
 ### 2. Firebase Setup
